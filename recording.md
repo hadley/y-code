@@ -4,9 +4,11 @@
 
 ![Title slide: "y code when ai?"](slides/slides.001.jpeg)
 
+Today I wanted to share my thinking about AI. I'm someone who writes a lot of code, and it's really changed the way that I produce our packages, but I still fundamentally believe that code is super important. So that's something we'll talk through today.
+
 ![Alternative title slide: "lowkenuinely skills-maxxing fr before you get code-mogged by AI"](slides/slides.002.jpeg)
 
-Today I wanted to share my thinking about AI. I'm someone who writes a lot of code, and it's really changed the way that I produce our packages, but I still fundamentally believe that code is super important. So that's something we'll talk through today. And given the success of packages like [genzplyr](https://hadley.github.io/genzplyr/), I also have an alternative talk title for you: lowkenuinely skills-maxxing fr before you get code-mogged by AI. So if you understand what that means, you are well set up to succeed in the coming years.
+And given the success of packages like [genzplyr](https://hadley.github.io/genzplyr/), I also have an alternative talk title for you: lowkenuinely skills-maxxing fr before you get code-mogged by AI. So if you understand what that means, you are well set up to succeed in the coming years.
 
 ## Big picture
 
@@ -16,17 +18,23 @@ I want to start with the big picture. The first thing is that no matter how you 
 
 ![Illustration: a man dancing joyfully with a friendly robot](slides/slides.005.jpeg)
 
+But on the plus side, I think you can actually have a great time with AI. It can be genuinely fun and genuinely empowering.
+
 ![Illustration: split scene — a man typing at a typewriter, and the same man relaxing on a couch talking with a robot](slides/slides.006.jpeg)
 
-But on the plus side, I think you can actually have a great time with AI. It can be genuinely fun and genuinely empowering. For me personally, a lot of this resolves around changing the way that I think about producing code. No longer is it me typing code directly into the computer; now I'm having this conversation with a robot — [Claude](https://claude.ai), in my case, which we'll come back to later — that's interpreting my thoughts and providing a remarkable iterative feedback loop that I still find really rewarding.
+For me personally, a lot of this resolves around changing the way that I think about producing code. No longer is it me typing code directly into the computer; now I'm having this conversation with a robot — [Claude](https://claude.ai), in my case, which we'll come back to later — that's interpreting my thoughts and providing a remarkable iterative feedback loop that I still find really rewarding.
 
 ![Illustration: a man and a robot at a forking path — a bright spring forest on one side, a dark forest on the other](slides/slides.007.jpeg)
 
+But there's definitely a fork in the road — there are two paths you can take when using AI to write code. The first is the one you probably hear the most about in the media.
+
 ![Illustration: a man addressing a factory floor full of robots working at computers](slides/slides.008.jpeg)
+
+This is the scenario where you become the manager of an army of robots, a factory of robots who are constantly beavering away day in, day out, and you're frantically trying to feed them with as many good ideas as you possibly can. Taken to its extreme, this leads to something pretty dystopian.
 
 ![Illustration: a post-apocalyptic "Gas Town" — a man riding a spiked war truck, cracking a whip over scrappy robots](slides/slides.009.jpeg)
 
-But there's definitely a fork in the road — there are two paths you can take when using AI to write code. The first is the one you probably hear the most about in the media. This is the scenario where you become the manager of an army of robots, a factory of robots who are constantly beavering away day in, day out, and you're frantically trying to feed them with as many good ideas as you possibly can. Taken to its extreme, this leads to something pretty dystopian. I don't know if any of you have seen Steve Yegge, a pretty famous computer programmer and software engineer; his ["Gas Town"](https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04) piece depicts this dystopian future where all you're doing is trying to optimize the sheer volume of code that you produce.
+I don't know if any of you have seen Steve Yegge, a pretty famous computer programmer and software engineer; his ["Gas Town"](https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04) piece depicts this dystopian future where all you're doing is trying to optimize the sheer volume of code that you produce.
 
 ![Illustration: robots writing code and flowcharts on whiteboards](slides/slides.010.jpeg)
 
@@ -148,9 +156,11 @@ So I think this is a really interesting and powerful pattern: by representing wh
 
 ![Screenshot: the ggsql.org website — "Query · Visualize · Understand"](slides/slides.031.jpeg)
 
+Another tool we've been working on recently is [ggsql](https://ggsql.org). If you've heard of ggplot and you've heard of SQL, you can pretty easily imagine what ggsql is: it's just [ggplot2](https://ggplot2.tidyverse.org) syntax expressed as SQL. If you're familiar with R or Python, you're probably thinking, well, why would I want to do that? And that's a totally reasonable position. But there are a very large number of people who only know SQL and don't know R or Python, and those people haven't had a good visualization framework before.
+
 ![Code slide: "Some ggsql" — a penguins query with VISUALISE / DRAW / PLACE / SCALE / LABEL clauses](slides/slides.032.jpeg)
 
-Another tool we've been working on recently is [ggsql](https://ggsql.org). If you've heard of ggplot and you've heard of SQL, you can pretty easily imagine what ggsql is: it's just [ggplot2](https://ggplot2.tidyverse.org) syntax expressed as SQL. If you're familiar with R or Python, you're probably thinking, well, why would I want to do that? And that's a totally reasonable position. But there are a very large number of people who only know SQL and don't know R or Python, and those people haven't had a good visualization framework before. So now you can write SQL code that creates visualizations, the same way you can write ggplot2 code in R or [plotnine](https://plotnine.org) code in Python. This is powerful because you're helping people move away from a point-and-click GUI to text — and text is great, because an AI can write it for you, you can diff it to see what's changed, and other people can read and review it.
+So now you can write SQL code that creates visualizations, the same way you can write ggplot2 code in R or [plotnine](https://plotnine.org) code in Python. This is powerful because you're helping people move away from a point-and-click GUI to text — and text is great, because an AI can write it for you, you can diff it to see what's changed, and other people can read and review it.
 
 ![ggsql output: a scatterplot, "Relationship between bill dimensions in 3 species of penguins"](slides/slides.033.jpeg)
 
