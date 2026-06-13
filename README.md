@@ -2,6 +2,8 @@
 
 *Hadley Wickham, Chief Scientist, Posit · June 2026*
 
+📺 [Watch the talk on YouTube](https://www.youtube.com/watch?v=oi5mopOO4_Y)
+
 ![Title slide: "y code when ai?"](slides/slides.001.jpeg)
 
 Today I wanted to share my thinking about AI. I'm someone who writes a lot of code, and it's really changed the way that I produce our packages, but I still fundamentally believe that code is super important. So that's something we'll talk through today.
